@@ -1,6 +1,6 @@
 # News Bender Legal Pages
 
-GitHub Pages for CineMind: AI Movies & TV Shows.
+GitHub Pages for News Bender.
 
 - [Privacy Policy](privacy.html)
 - [Terms of Use](terms.html)
